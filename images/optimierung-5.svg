@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="114.88" height="94.73" viewBox="0 0 114.88 94.73">
+  <title>optimierung-5.svg</title>
+  <g id="Ebene_1">
+    <path d="M42.155 83.685 L11.668 83.685 C10.563 83.685 9.668 82.79 9.668 81.685 L9.668 12.982 C9.668 11.878 10.563 10.982 11.668 10.982 L103.445 10.982 C104.55 10.982 105.445 11.878 105.445 12.982 L105.445 47.659" fill="none" stroke="#38e8ff" stroke-width="2.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <path class="st2" d="M75.178 48.598 C75.178 48.166 74.761 47.95 74.404 47.861 L70.313 46.892 L69.516 44.978 L68.935 43.644 L71.208 40.016 C71.453 39.621 71.349 39.189 71.044 38.883 L69.606 37.453 L68.362 36.201 C68.101 35.941 67.743 35.911 67.393 36.037 L65.709 37.118 L63.668 38.384 L60.405 36.961 L59.384 32.625 C59.31 32.32 58.982 32.178 58.714 32.104 L54.638 32.104 C54.221 32.141 53.938 32.409 53.849 32.811 L52.895 36.961 L49.602 38.377 L46.004 36.097 C45.631 35.881 45.221 35.933 44.901 36.209 L42.145 38.965 C41.914 39.271 41.869 39.636 42.07 39.971 L44.342 43.637 L42.957 46.885 L38.68 47.898 C38.33 48.01 38.099 48.271 38.069 48.643 L38.099 52.763 C38.099 53.106 38.419 53.352 38.717 53.426 L42.964 54.424 L43.344 55.348 L44.342 57.687 L41.995 61.45 C41.839 61.703 41.936 62.15 42.137 62.351 L44.916 65.138 C45.244 65.369 45.594 65.436 45.952 65.242 L49.61 62.94 L52.88 64.34 L53.886 68.676 C54.013 68.997 54.251 69.168 54.586 69.22 L58.594 69.22 C59.086 69.22 59.339 68.885 59.444 68.453 L60.39 64.333 L63.653 62.94 L67.289 65.22 C67.676 65.421 68.078 65.369 68.414 65.071 L71.066 62.418 C71.394 62.091 71.431 61.658 71.193 61.271 L68.935 57.658 L69.516 56.339 L70.321 54.409 L74.612 53.396 C74.955 53.314 75.193 53.009 75.193 52.651 L75.178 48.576 Z M56.628 58.306 C52.411 58.306 48.984 54.886 48.984 50.662 C48.984 46.438 52.403 43.018 56.628 43.018 C60.852 43.018 64.271 46.438 64.271 50.662 C64.271 54.886 60.852 58.306 56.628 58.306 Z" fill="none" stroke="#38e8ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="st0" d="M54.407 55.207 C52.783 54.365 51.673 52.674 51.673 50.722 C51.673 47.935 53.931 45.67 56.724 45.67 C56.839 45.67 56.952 45.674 57.064 45.682" fill="none" stroke="#38e8ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line class="st0" x1="57.775" y1="49.246" x2="60.159" y2="46.587" fill="none" stroke="#38e8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="st0" cx="56.65" cy="50.297" r="1.542" fill="none" stroke="#38e8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g>
+      <ellipse class="st2" cx="88.407" cy="67.061" rx="3.974" ry="5.513" fill="none" stroke="#38e8ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="st2" d="M98.192 87.71 C98.192 87.526 98.215 87.354 98.215 87.17 C98.215 81.703 93.931 77.282 88.66 77.282 C83.389 77.282 79.105 81.715 79.105 87.17 C79.105 87.331 79.116 87.48 79.128 87.641 C83.285 89.295 90.532 91.052 98.192 87.71 Z" fill="none" stroke="#38e8ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <line class="st0" x1="93.369" y1="18.468" x2="98.215" y2="18.468" fill="none" stroke="#38e8ff" stroke-width="2.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <line class="st0" x1="83.985" y1="18.468" x2="88.831" y2="18.468" fill="none" stroke="#38e8ff" stroke-width="2.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <line class="st0" x1="74.799" y1="18.468" x2="79.645" y2="18.468" fill="none" stroke="#38e8ff" stroke-width="2.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <line class="st0" x1="65.462" y1="18.468" x2="70.308" y2="18.468" fill="none" stroke="#38e8ff" stroke-width="2.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <line class="st0" x1="17.145" y1="18.468" x2="29.938" y2="18.468" fill="none" stroke="#38e8ff" stroke-width="2.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <line class="st0" x1="17.145" y1="22.269" x2="26.189" y2="22.269" fill="none" stroke="#38e8ff" stroke-width="2.5" stroke-linecap="round" stroke-miterlimit="10"/>
+  </g>
+</svg>
